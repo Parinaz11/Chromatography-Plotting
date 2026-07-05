@@ -115,7 +115,7 @@ Generates standard GC chromatograms while maintaining the same styling and proce
 Clone the repository:
 
 ```bash
-git clone https://github.com/Parinaz11/Chromatography-Plotting.git
+git clone https://github.com/Parinaz11/Procedural-Chromatography-Plotting.git
 ```
 
 Install the required dependencies:
